@@ -27,16 +27,11 @@ python -m venv .venv
 
 ## 发布到 GitHub Pages
 
-1. 登录 GitHub，新建一个名称为 `你的用户名.github.io` 的公开空仓库。
-2. 在本地的 `my-website` 文件夹打开终端。把下面网址里的两个 `你的用户名` 换成自己的 GitHub 用户名，再逐行运行。如果浏览器打开了 GitHub 登录页面，按提示完成登录。
+网站源码保存在 [hemingqizhen 仓库](https://github.com/jfv5j7k6wd-sys/hemingqizhen)，网站地址为 [GitHub Pages](https://jfv5j7k6wd-sys.github.io/hemingqizhen/)。
 
-   ```powershell
-   git remote add origin https://github.com/你的用户名/你的用户名.github.io.git
-   git push -u origin main
-   ```
+每次推送到 `main` 分支，GitHub Actions 会重新构建并发布网站。打开 [Actions 页面](https://github.com/jfv5j7k6wd-sys/hemingqizhen/actions)，可以查看发布进度。需要手动发布时，在 **Deploy to GitHub Pages** 中点 **Run workflow** 并选择 `main` 分支。
 
-3. 在仓库的 **Settings → Pages** 中把 **Source** 选为 **GitHub Actions**。
-4. 在 **Actions** 中打开 **Deploy to GitHub Pages**，点 **Run workflow** 运行 `main` 分支。部署成功后可打开 `https://你的用户名.github.io/`，也可以在本次运行的部署结果里找到实际网址。以后推送到 `main` 会自动触发更新。
+如果仓库需要重新启用 Pages，在 [Pages 设置](https://github.com/jfv5j7k6wd-sys/hemingqizhen/settings/pages) 中把 **Source** 选为 **GitHub Actions**。
 
 [GitHub Pages 官方发布说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-with-a-custom-github-actions-workflow)
 
