@@ -27,11 +27,11 @@ python -m venv .venv
 
 ## 发布到 GitHub Pages
 
-网站源码保存在 [hemingqizhen 仓库](https://github.com/jfv5j7k6wd-sys/hemingqizhen)，网站地址为 [GitHub Pages](https://jfv5j7k6wd-sys.github.io/hemingqizhen/)。
+网站源码位于 [hemingqizhen 仓库](https://github.com/Andrea-gpu/hemingqizhen)。部署成功后可以通过 [GitHub Pages](https://andrea-gpu.github.io/hemingqizhen/) 访问。
 
-每次推送到 `main` 分支，GitHub Actions 会重新构建并发布网站。打开 [Actions 页面](https://github.com/jfv5j7k6wd-sys/hemingqizhen/actions)，可以查看发布进度。需要手动发布时，在 **Deploy to GitHub Pages** 中点 **Run workflow** 并选择 `main` 分支。
+每次推送到 `main` 分支，GitHub Actions 会重新构建并发布网站。打开 [Actions 页面](https://github.com/Andrea-gpu/hemingqizhen/actions)，可以查看发布进度。需要手动发布时，在 **Deploy to GitHub Pages** 中点 **Run workflow** 并选择 `main` 分支。
 
-如果仓库需要重新启用 Pages，在 [Pages 设置](https://github.com/jfv5j7k6wd-sys/hemingqizhen/settings/pages) 中把 **Source** 选为 **GitHub Actions**。
+如果仓库需要重新启用 Pages，在 [Pages 设置](https://github.com/Andrea-gpu/hemingqizhen/settings/pages) 中把 **Source** 选为 **GitHub Actions**。
 
 [GitHub Pages 官方发布说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-with-a-custom-github-actions-workflow)
 
