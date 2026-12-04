@@ -1,0 +1,27 @@
+site_name: 我的网站
+site_url: !ENV SITE_URL
+
+theme:
+  name: material
+  language: zh
+  custom_dir: overrides
+  font: false
+  palette:
+    scheme: default
+  features:
+    - navigation.tabs
+    - navigation.indexes
+
+nav:
+  - 主页: index.md
+  - 课程:
+      - course/index.md
+      - 示例课程: course/example.md
+  - 友链: friends/index.md
+  - 关于: about/index.md
+
+extra_css:
+  - stylesheets/site.css
+
+extra:
+  generator: false
