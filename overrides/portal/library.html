@@ -1,0 +1,14 @@
+<section class="wrap page-head">
+  <h1>学习资料库</h1>
+  <p>学长学姐分享的学习资料。打开网页就能查找、预览或下载。</p>
+</section>
+<section class="wrap page-body">
+  <form id="library-filter" class="search-bar" role="search" aria-label="查找学习资料">
+    <label class="search-field">关键词<input id="resource-search" type="search" placeholder="搜索标题、科目或关键词" maxlength="80"></label>
+    <label>科目<select id="resource-subject"><option value="">全部科目</option></select></label>
+    <label>适用年级<select id="resource-grade"><option value="">全部年级</option></select></label>
+    <label>类型<select id="resource-type"><option value="">全部类型</option></select></label>
+  </form>
+  <p id="library-status" class="notice" role="status">正在读取资料库…</p>
+  <div id="resource-list" class="catalog-list"></div>
+</section>

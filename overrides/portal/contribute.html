@@ -1,0 +1,56 @@
+<section class="wrap narrow page-head">
+  <h1>学长学姐入口</h1>
+  <p>参与兴趣卡匹配，或把自己整理的学习资料分享给乐中同学。填写后下载投稿包，发给宣讲负责人发布。</p>
+</section>
+<section class="wrap narrow page-body">
+  <nav class="form-switch" aria-label="投稿类型">
+    <button type="button" class="switch-button" data-form="mentor" aria-pressed="true">登记我的信息</button>
+    <button type="button" class="switch-button" data-form="resource" aria-pressed="false">上传学习资料</button>
+  </nav>
+  <form id="mentor-form" class="surface form-stack">
+    <h2>登记为学长学姐</h2>
+    <div class="form-grid">
+      <label>公开昵称<input name="name" required maxlength="24" autocomplete="nickname"></label>
+      <label>所在年级<select name="year" required>
+        <option value="">请选择</option><option>大一</option><option>大二</option><option>大三</option><option>大四</option><option>大五及以上</option><option>研究生</option>
+      </select></label>
+    </div>
+    <label>专业或方向<input name="major" required maxlength="50"></label>
+    <label>兴趣爱好<input name="hobbies" maxlength="120" aria-describedby="mentor-tag-hint"></label>
+    <label>愿意聊的话题<input name="topics" required maxlength="120" aria-describedby="mentor-tag-hint"></label>
+    <p id="mentor-tag-hint" class="field-hint">每项最多填写 8 个标签，用顿号或逗号分隔。</p>
+    <label>交流习惯<input name="style" maxlength="120" placeholder="用自己的话描述你喜欢的交流方式"></label>
+    <label>想对乐中同学说什么 <span class="optional">选填</span><textarea name="bio" rows="3" maxlength="220"></textarea></label>
+    <div class="form-grid">
+      <label>联系方式类型<select name="contactMethod" required>
+        <option value="">请选择</option><option>QQ</option><option>微信</option><option>邮箱</option><option>其他</option>
+      </select></label>
+      <label>同意公开的联系方式<input name="contact" required maxlength="100"></label>
+    </div>
+    <label class="check-label"><input name="consent" type="checkbox" required><span>我同意审核通过后在公开网站展示本表所填信息和联系方式。</span></label>
+    <div class="form-actions"><button class="button button-primary" type="submit">下载报名投稿包</button></div>
+    <p id="mentor-form-status" role="status" class="form-status" hidden></p>
+  </form>
+  <form id="resource-form" class="surface form-stack" hidden>
+    <h2>上传学习资料</h2>
+    <label>资料标题<input name="title" required maxlength="80"></label>
+    <div class="form-grid">
+      <label>公开署名<input name="author" required maxlength="24"></label>
+      <label>科目或主题<input name="subject" required maxlength="24"></label>
+      <label>适用年级<select name="grade" required>
+        <option value="">请选择</option><option>高一</option><option>高二</option><option>高三</option><option>高中通用</option><option>大学入门</option><option>不限年级</option>
+      </select></label>
+      <label>资料类型<select name="type" required>
+        <option value="">请选择</option><option>学习笔记</option><option>错题整理</option><option>复习提纲</option><option>学习方法</option><option>其他</option>
+      </select></label>
+    </div>
+    <label>资料简介<textarea name="description" rows="4" maxlength="400" required placeholder="写明内容和适合什么时候使用"></textarea></label>
+    <label class="file-input">选择文件
+      <input name="file" type="file" accept=".pdf,.docx,.pptx,.xlsx,.png,.jpg,.jpeg,.txt,.md" required aria-describedby="file-hint">
+      <span id="file-hint" class="field-hint">每次 1 个文件，最大 15 MB。支持 PDF、Office 文档、图片及纯文本。</span>
+    </label>
+    <label class="check-label"><input name="consent" type="checkbox" required><span>我确认可以公开分享这份资料。审核通过后，网站访客可以下载。</span></label>
+    <div class="form-actions"><button class="button button-primary" type="submit">下载资料投稿包</button></div>
+    <p id="resource-form-status" role="status" class="form-status" hidden></p>
+  </form>
+</section>

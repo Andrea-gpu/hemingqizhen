@@ -1,6 +1,4 @@
 ---
-template: home.html
-hide:
-  - navigation
-  - toc
+template: portal.html
+screen: home
 ---

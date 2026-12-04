@@ -1,0 +1,19 @@
+<section class="wrap narrow page-head">
+  <h1>我的兴趣卡</h1>
+  <p>选你想聊的内容，看看哪些浙大学长学姐和你有共同话题。答案在当前浏览器处理。</p>
+</section>
+<section class="wrap narrow page-body">
+  <p id="match-status" class="notice" role="status" hidden></p>
+  <form id="match-form" class="surface" hidden>
+    <div class="step-heading">
+      <p id="step-label" class="step-label"></p>
+      <progress id="step-progress" value="1" max="4" aria-label="兴趣卡进度"></progress>
+    </div>
+    <div id="match-step"></div>
+    <div class="form-actions">
+      <button class="button button-secondary" id="previous-step" type="button" hidden>上一步</button>
+      <button class="button button-primary" id="next-step" type="submit">继续</button>
+    </div>
+  </form>
+  <div id="match-results" class="results" hidden></div>
+</section>

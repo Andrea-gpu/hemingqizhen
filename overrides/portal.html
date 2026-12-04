@@ -1,0 +1,46 @@
+{% set screen = page.meta.screen %}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#003153">
+  <meta name="description" content="浙江大学学长学姐与浙江省乐清中学同学的交流站。用兴趣卡找人聊天，也可以浏览和下载学长学姐分享的学习资料。">
+  <title>{% if screen != 'home' %}{{ page.title }} · {% endif %}鹤鸣启真</title>
+  <link rel="icon" href="{{ 'images/heming-qizhen.jpg' | url }}">
+  <link rel="stylesheet" href="{{ 'stylesheets/portal.css' | url }}">
+  {% if screen != 'home' %}
+  <script type="module" src="{{ ('javascripts/' ~ screen ~ '.js') | url }}"></script>
+  {% endif %}
+</head>
+<body>
+  <a class="skip-link" href="#content">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ 'index.html' | url }}">
+        <img src="{{ 'images/heming-qizhen.jpg' | url }}" alt="" width="46" height="46">
+        <span>鹤鸣启真</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="{{ 'index.html' | url }}"{% if screen == 'home' %} aria-current="page"{% endif %}>首页</a>
+        <a href="{{ 'match/' | url }}"{% if screen == 'match' %} aria-current="page"{% endif %}>兴趣卡匹配</a>
+        <a href="{{ 'library/' | url }}"{% if screen == 'library' %} aria-current="page"{% endif %}>资料库</a>
+      </nav>
+      <a class="contribute-link" href="{{ 'contribute/' | url }}"{% if screen == 'contribute' %} aria-current="page"{% endif %}>学长学姐入口</a>
+    </div>
+  </header>
+  <main id="content" tabindex="-1">
+    {% include 'portal/' ~ screen ~ '.html' %}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="footer-brand" href="{{ 'index.html' | url }}">鹤鸣启真</a>
+      <p>浙江大学学长学姐与浙江省乐清中学同学的交流站</p>
+      <a href="{{ 'review/' | url }}">投稿管理</a>
+    </div>
+  </footer>
+  {% if screen != 'home' %}
+  <noscript><p class="wrap no-script">请启用 JavaScript 后使用此功能。</p></noscript>
+  {% endif %}
+</body>
+</html>

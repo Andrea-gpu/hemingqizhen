@@ -1,0 +1,21 @@
+<section class="wrap narrow page-head">
+  <h1>投稿管理</h1>
+  <p>导入学长学姐发来的投稿包，核对后发布到公开名录和资料库。</p>
+</section>
+<section class="wrap narrow page-body">
+  <form id="review-login" class="surface form-stack">
+    <h2>组织者验证</h2>
+    <p>请使用 Andrea-gpu 的 GitHub 访问令牌。只需要为 hemingqizhen 仓库授予 Contents 读写权限。令牌仅用于当前页面的审核会话。</p>
+    <label>GitHub 访问令牌<input name="token" type="password" autocomplete="off" required></label>
+    <p class="field-hint"><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">创建细粒度访问令牌</a></p>
+    <div class="form-actions"><button type="submit" class="button button-primary">进入审核</button></div>
+  </form>
+  <p id="review-status" class="notice" role="status" hidden></p>
+  <section id="review-import" class="surface form-stack review-import" hidden>
+    <h2>导入投稿包</h2>
+    <label>选择学长学姐发来的 JSON 文件<input id="review-package" type="file" accept=".json,application/json"></label>
+    <div id="review-draft" class="catalog-list"></div>
+  </section>
+  <h2 id="published-heading" class="published-heading" hidden>已发布内容</h2>
+  <div id="review-queue" class="catalog-list" hidden></div>
+</section>

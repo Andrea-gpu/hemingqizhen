@@ -1,6 +1,18 @@
-# 我的网站
+# 鹤鸣启真
 
-用 MkDocs 和 Material 主题搭建的中文个人网站。内容是 `docs` 文件夹里的 Markdown 文件，用记事本也可以编辑。
+浙江大学学长学姐与浙江省乐清中学同学的交流站。公开网页、名录和已发布资料由 GitHub Pages 提供。
+
+## 两项功能
+
+- 「兴趣卡匹配」从已发布的学长学姐资料中提取可选标签。学生可以添加自己的标签，匹配结果在浏览器中计算。
+- 「资料库」公开搜索、查看和下载已发布的资料。PDF 支持在浏览器中打开。
+- 学长学姐从「学长学姐入口」登记公开资料或选择文件，再把网页生成的 JSON 投稿包发给宣讲负责人。
+
+## 审核投稿
+
+从网站页脚打开 [投稿管理](https://andrea-gpu.github.io/hemingqizhen/review/)。使用 Andrea-gpu 账号创建细粒度 GitHub 访问令牌，范围选 hemingqizhen 这一个仓库，仓库的 Contents 权限选 Read and write。令牌只保存在打开的页面内存中，刷新或关闭页面后需要重新输入。
+
+选中收到的 JSON 投稿包。核对报名信息，或下载原文件核对资料，确认公开发布后 GitHub Pages 会自动更新。需要撤下时，在同一个页面点「下架」。
 
 ## 在电脑上预览
 
@@ -19,11 +31,11 @@ python -m venv .venv
 
 浏览器打开 [本地预览](http://127.0.0.1:8000/)。改完文件并保存，浏览器会刷新。想关闭预览时，在终端按 `Ctrl + C`。
 
-## 修改内容
+## 修改页面
 
-- 改网站名时，编辑 `mkdocs.yml` 里的 `site_name`，主页大标题也会随之更新。
-- 改课程笔记时，编辑 `docs/course/example.md`。想加一篇文章，可以复制这个文件，换个英文文件名，然后在 `mkdocs.yml` 的 `nav` 和 `docs/course/index.md` 的文章列表中各加一条链接。
-- 编辑 `docs/friends/index.md` 可以换成自己的友链，编辑 `docs/about/index.md` 可以写自己的介绍。
+- 页面布局和文案在 `overrides/portal/`。
+- Logo 位于 `docs/images/heming-qizhen.jpg`，配色和排版在 `docs/stylesheets/portal.css`。
+- 匹配、资料库和投稿工具在 `docs/javascripts/`。已公开的名录索引在 `docs/data/catalog.json`。
 
 ## 发布到 GitHub Pages
 
